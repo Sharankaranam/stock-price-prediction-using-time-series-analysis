@@ -1,3 +1,4 @@
+import os
 import numpy as np
 import pandas as pd
 from alpha_vantage.timeseries import TimeSeries
@@ -8,7 +9,7 @@ from tensorflow.keras.layers import LSTM, Dense
 import matplotlib.pyplot as plt
 
 # Define API key
-api_key = 'B9I2SS3DP9ZKFC9Y'
+api_key = os.environ["ALPHA_VANTAGE_API_KEY"]
 
 # stock symbol and time period
 symbol = input("Enter the stock symbol (e.g., AAPL): ").strip().upper()

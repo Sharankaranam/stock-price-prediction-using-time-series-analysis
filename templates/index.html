@@ -16,6 +16,14 @@
     <h2>Stock Symbol: {{ symbol }}</h2>
     {% endif %}
     
+    {% if error %}
+    <p>{{ error }}</p>
+    {% endif %}
+
+    {% if last_sma %}
+    <h3>Latest 10-minute moving average: {{ last_sma }}</h3>
+    {% endif %}
+
     {% if prices %}
     <h3>Actual Prices</h3>
     <ul>

@@ -1,9 +1,10 @@
+import os
 import requests
 import pandas as pd
 from flask import Flask, render_template, request
 
 # Define your Alpha Vantage API key
-api_key = 'YOUR_API_KEY_HERE'
+api_key = os.environ["ALPHA_VANTAGE_API_KEY"]
 
 # Initialize Flask
 app = Flask(__name__)
@@ -51,4 +52,4 @@ def index():
     return render_template('index.html')
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(debug=os.environ.get("FLASK_DEBUG") == "1")

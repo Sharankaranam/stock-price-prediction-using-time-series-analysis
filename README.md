@@ -17,4 +17,6 @@ Dependencies:
 4)scikit-learn;
 5)TensorFlow;
 
+Setup: get a free Alpha Vantage key and set it before running, e.g. `export ALPHA_VANTAGE_API_KEY=your_key`.
+
 Note: Ensure you have the required dependencies installed and properly configured before running the application.

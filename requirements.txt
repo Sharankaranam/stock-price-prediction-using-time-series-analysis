@@ -1,0 +1,8 @@
+flask
+numpy
+pandas
+requests
+alpha_vantage
+scikit-learn
+tensorflow
+matplotlib
